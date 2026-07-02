@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-brand-primary: #ff5a24;
+  --color-brand-secondary: #ff7a1a;
+  --color-brand-accent: #ffb800;
+  --color-brand-navy-deep: #0c1e5b;
+  --color-brand-navy-mid: #1b3a8a;
+  --color-brand-bg: #f4f5fa;
+  --color-brand-surface: #ffffff;
+
+  --font-heading: 'Montserrat', sans-serif;
+  --font-sans: 'Poppins', sans-serif;
+
+  --radius-card: 24px;
+  --radius-pill: 80px;
+
+  --shadow-card: 0 3px 14px #00000010;
+}
+
+body {
+  background-color: var(--color-brand-bg);
+  color: var(--color-brand-navy-deep);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
